@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { TourViewer } from "@/components/tour360/TourViewer";
 import { getTour, listTourSlugs } from "@/lib/tour360";
@@ -48,12 +47,22 @@ export default async function TourPage({
   return (
     <div className="pb-24 md:pb-12">
       <header className="px-6 max-w-7xl mx-auto pt-12 pb-8">
-        <Link
-          href="/video-in-azienda"
-          className="inline-flex items-center gap-1 text-primary font-bold tracking-[0.2em] uppercase text-xs mb-4 hover:gap-2 transition-all"
-        >
-          <ArrowLeft size={14} aria-hidden="true" /> {t("allTours")}
-        </Link>
+        <nav aria-label={t("breadcrumb")} className="mb-4">
+          <ol className="flex items-center gap-3 font-bold tracking-[0.2em] uppercase text-xs">
+            <li>
+              <Link
+                href="/video-in-azienda"
+                className="text-primary underline decoration-primary/30 decoration-1 underline-offset-[6px] hover:decoration-primary transition-colors"
+              >
+                {t("allTours")}
+              </Link>
+            </li>
+            <li aria-hidden="true" className="h-px w-6 bg-outline-variant" />
+            <li aria-current="page" className="text-on-surface-variant">
+              {tour.title}
+            </li>
+          </ol>
+        </nav>
         <h1 className="text-4xl md:text-6xl font-[var(--font-plus-jakarta)] font-extrabold text-secondary tracking-tighter leading-[0.95]">
           {tour.title}
         </h1>

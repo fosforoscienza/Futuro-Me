@@ -69,6 +69,17 @@ export async function listTourSlugs(): Promise<string[]> {
   }
 }
 
+// Le descrizioni scritte nell'editor usano emoji come elenco puntato: sul sito
+// le togliamo, riga per riga, senza toccare il resto del testo.
+function plainText(text?: string): string | undefined {
+  const clean = text
+    ?.split("\n")
+    .map((line) => line.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, "").replace(/ {2,}/g, " ").trim())
+    .join("\n")
+    .trim();
+  return clean || undefined;
+}
+
 export async function getTour(slug: string): Promise<Tour | null> {
   if (!SLUG_RE.test(slug)) return null;
   let raw: string;
@@ -87,7 +98,7 @@ export async function getTour(slug: string): Promise<Tour | null> {
   return {
     slug,
     title: data.title,
-    description: data.description?.trim() || undefined,
+    description: plainText(data.description),
     startSceneId: data.startSceneId,
     scenes: data.scenes.map((scene) => ({
       id: scene.id,

@@ -1,5 +1,5 @@
-/* Hotspot del tour 360°: ricalcano l'aspetto dell'editor (frecce sul pavimento,
-   etichetta sotto), con i colori del sito. */
+/* Hotspot del tour 360°: stessa posizione dell'editor (segni di passaggio sul
+   pavimento, etichetta sotto), con i colori del sito. */
 .tour360-viewer .psv-container {
   background: var(--color-inverse-surface);
 }
@@ -41,21 +41,38 @@
   place-items: center;
   width: var(--s);
   height: var(--s);
-  filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.55));
+  filter: drop-shadow(0 4px 10px rgb(0 0 0 / 0.45));
 }
 
 .tour360-hs__arrow svg {
   width: 100%;
   height: 100%;
-  fill: rgb(255 249 235 / 0.92);
-  stroke: var(--color-primary-container);
-  stroke-width: 2.5;
-  stroke-linejoin: round;
-  transition: fill 0.2s ease;
+  overflow: visible;
 }
 
-.tour360-hs--arrow:hover .tour360-hs__arrow svg {
-  fill: var(--color-primary-fixed-dim);
+.tour360-hs__arrow .ring {
+  fill: rgb(30 28 16 / 0.38);
+  stroke: rgb(255 249 235 / 0.95);
+  stroke-width: 1.6;
+  transition: fill 0.3s ease;
+}
+
+.tour360-hs__arrow .chevron {
+  fill: none;
+  stroke: #fff9eb;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke 0.3s ease, transform 0.3s ease;
+}
+
+.tour360-hs--arrow:hover .ring {
+  fill: rgb(255 249 235 / 0.95);
+}
+
+.tour360-hs--arrow:hover .chevron {
+  stroke: var(--color-on-surface);
+  transform: translateY(-2px);
 }
 
 .tour360-hs--image {
@@ -79,7 +96,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tour360-hs__arrow svg {
+  .tour360-hs__arrow .ring,
+  .tour360-hs__arrow .chevron {
     transition: none;
   }
 }

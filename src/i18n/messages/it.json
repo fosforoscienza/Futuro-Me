@@ -12,6 +12,8 @@
     "home": "Home",
     "project": "Il Progetto",
     "laborMarket": "Mercato del Lavoro",
+    "companyVideos": "Video in azienda",
+    "companyVideosShort": "Aziende",
     "news": "News",
     "archive": "Archivio",
     "contacts": "Contatti",
@@ -367,7 +369,7 @@
     "metaTitle": "Visita a 360°",
     "metaDescription": "Esplora a 360° gli ambienti di lavoro del progetto Il Futuro Me.",
     "eyebrow": "Visita a 360°",
-    "intro": "Trascina per guardarti intorno e clicca sulle frecce a terra per spostarti. Puoi anche scegliere un ambiente dall’elenco sotto.",
+    "intro": "Trascina per guardarti intorno e clicca sui cerchi bianchi a terra per spostarti. Puoi anche scegliere un ambiente dall’elenco sotto.",
     "viewerLabel": "Visita a 360°: {title}",
     "scenesLabel": "Ambienti della visita",
     "goTo": "Vai a",
@@ -393,11 +395,12 @@
     },
     "playVideo": "Guarda il video",
     "openLink": "Apri il link",
-    "introVideo": "I cerchi con la persona aprono un video: alza il volume.",
+    "introVideo": "I dischi gialli con la persona aprono un video: alza il volume.",
     "scenesCount": "{count, plural, one {# ambiente} other {# ambienti}}",
     "videosCount": "{count, plural, one {# video} other {# video}}",
     "allTours": "Video in azienda",
-    "open": "Entra"
+    "open": "Entra nel tour",
+    "breadcrumb": "Percorso"
   },
   "companyVideos": {
     "metaTitle": "Video in azienda",
