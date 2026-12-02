@@ -123,3 +123,11 @@ export async function getTour(slug: string): Promise<Tour | null> {
     })),
   };
 }
+
+// Tutti i tour pubblicabili, in ordine di titolo.
+export async function listTours(): Promise<Tour[]> {
+  const tours = await Promise.all((await listTourSlugs()).map((slug) => getTour(slug)));
+  return tours
+    .filter((t): t is Tour => t !== null)
+    .sort((a, b) => a.title.localeCompare(b.title, "it"));
+}

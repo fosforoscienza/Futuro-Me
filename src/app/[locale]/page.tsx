@@ -66,6 +66,7 @@ function HomeContent({
   const sections = [
     { title: t("home.marketTitle"), desc: t("home.marketDesc"), href: "/mercato-lavoro" as const },
     { title: t("home.projectTitle"), desc: t("home.projectDesc"), href: "/progetto" as const },
+    { title: t("home.toursTitle"), desc: t("home.toursDesc"), href: "/video-in-azienda" as const },
   ];
 
   const status = plenaryStatus(FIRST_PLENARY.map((p) => p.date));

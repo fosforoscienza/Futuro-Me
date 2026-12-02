@@ -64,7 +64,9 @@
       "total": "{count} classi in tutto",
       "place": "Al {place}"
     },
-    "numbersTitle": "Il progetto in numeri"
+    "numbersTitle": "Il progetto in numeri",
+    "toursTitle": "Video in azienda",
+    "toursDesc": "10 visite a 360° in aziende di diversi settori, con i video di chi ci lavora."
   },
   "project": {
     "title": "Il Progetto",
@@ -391,6 +393,36 @@
     },
     "playVideo": "Guarda il video",
     "openLink": "Apri il link",
-    "introVideo": "I cerchi con la persona aprono un video: alza il volume."
+    "introVideo": "I cerchi con la persona aprono un video: alza il volume.",
+    "scenesCount": "{count, plural, one {# ambiente} other {# ambienti}}",
+    "videosCount": "{count, plural, one {# video} other {# video}}",
+    "allTours": "Video in azienda",
+    "open": "Entra"
+  },
+  "companyVideos": {
+    "metaTitle": "Video in azienda",
+    "metaDescription": "10 video interattivi a 360° da aziende di diversi settori: l'azienda, le opportunità di carriera, i percorsi professionali, le competenze richieste e i valori.",
+    "eyebrow": "Il FuturoMe.it · Testimonianze aziendali",
+    "title": "Video in azienda",
+    "lead": "10 video interattivi da aziende di diversi settori. Ognuno racconta l'azienda, le opportunità di carriera che offre e i percorsi professionali possibili, e invita a riflettere su competenze richieste, valori aziendali e prospettive future.",
+    "why": "L'idea è semplice: vedere da vicino dove e come si lavora, per scoprire in che modo passioni e talenti possono diventare un'opportunità di carriera concreta.",
+    "howTitle": "Come funzionano",
+    "how1Title": "Guardati intorno",
+    "how1Desc": "Ogni video è una visita a 360°: trascina per esplorare gli ambienti, come se fossi lì.",
+    "how2Title": "Spostati",
+    "how2Desc": "Le frecce a terra ti portano da una stanza all'altra: uffici, laboratori, campi, cucine.",
+    "how3Title": "Ascolta chi ci lavora",
+    "how3Desc": "I cerchi con la persona aprono un video: chi lavora lì racconta cosa fa e come ci è arrivato.",
+    "askTitle": "Mentre guardi, chiediti",
+    "ask1": "Che cosa fa questa azienda, e in quale settore?",
+    "ask2": "Quali lavori ci sono, e che percorso hanno fatto le persone che li svolgono?",
+    "ask3": "Quali competenze servono? Quali valori contano qui?",
+    "ask4": "Come potrebbe cambiare questo lavoro nei prossimi anni?",
+    "toursTitle": "Le aziende",
+    "progress": "{ready} di {total} disponibili",
+    "comingSoon": "In arrivo",
+    "comingSoonDesc": "Una nuova azienda si aggiungerà presto.",
+    "context": "I video in azienda fanno parte della piattaforma Il FuturoMe.it, insieme alle storie ispiratrici di giovani professionisti e ai dati sul mercato del lavoro.",
+    "contextLink": "Vai al mercato del lavoro"
   }
 }

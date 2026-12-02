@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { ArrowLeft } from "lucide-react";
+import { Link } from "@/i18n/routing";
 import { TourViewer } from "@/components/tour360/TourViewer";
 import { getTour, listTourSlugs } from "@/lib/tour360";
 import { pageMetadata } from "@/lib/seo";
@@ -28,8 +30,6 @@ export async function generateMetadata({
     description: tour.description
       ? tour.description.replace(/\s+/g, " ").slice(0, 155).replace(/\s\S*$/, "") + "…"
       : t("metaDescription"),
-    // In prova: non indicizzata finché non è collegata dal sito.
-    noindex: true,
   });
 }
 
@@ -48,9 +48,12 @@ export default async function TourPage({
   return (
     <div className="pb-24 md:pb-12">
       <header className="px-6 max-w-7xl mx-auto pt-12 pb-8">
-        <p className="text-primary font-bold tracking-[0.2em] uppercase text-xs mb-4">
-          {t("eyebrow")}
-        </p>
+        <Link
+          href="/video-in-azienda"
+          className="inline-flex items-center gap-1 text-primary font-bold tracking-[0.2em] uppercase text-xs mb-4 hover:gap-2 transition-all"
+        >
+          <ArrowLeft size={14} aria-hidden="true" /> {t("allTours")}
+        </Link>
         <h1 className="text-4xl md:text-6xl font-[var(--font-plus-jakarta)] font-extrabold text-secondary tracking-tighter leading-[0.95]">
           {tour.title}
         </h1>

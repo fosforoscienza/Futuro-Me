@@ -64,7 +64,9 @@
       "total": "{count} classes in all",
       "place": "At {place}"
     },
-    "numbersTitle": "The project in numbers"
+    "numbersTitle": "The project in numbers",
+    "toursTitle": "Inside companies",
+    "toursDesc": "10 360° tours of companies in different sectors, with videos of the people who work there."
   },
   "project": {
     "title": "The Project",
@@ -391,6 +393,36 @@
     },
     "playVideo": "Watch the video",
     "openLink": "Open the link",
-    "introVideo": "The circles with a person open a video: turn the sound up."
+    "introVideo": "The circles with a person open a video: turn the sound up.",
+    "scenesCount": "{count, plural, one {# room} other {# rooms}}",
+    "videosCount": "{count, plural, one {# video} other {# videos}}",
+    "allTours": "Inside companies",
+    "open": "Step in"
+  },
+  "companyVideos": {
+    "metaTitle": "Inside companies",
+    "metaDescription": "10 interactive 360° videos from companies in different sectors: the company, career opportunities, career paths, required skills and values.",
+    "eyebrow": "Il FuturoMe.it · Company stories",
+    "title": "Inside companies",
+    "lead": "10 interactive videos from companies in different sectors. Each one tells the story of the company, the career opportunities it offers and the possible career paths, and invites you to think about required skills, company values and future prospects.",
+    "why": "The idea is simple: see up close where and how people work, and discover how passions and talents can become a real career opportunity.",
+    "howTitle": "How they work",
+    "how1Title": "Look around",
+    "how1Desc": "Every video is a 360° tour: drag to explore the rooms, as if you were there.",
+    "how2Title": "Move around",
+    "how2Desc": "The arrows on the floor take you from room to room: offices, workshops, fields, kitchens.",
+    "how3Title": "Listen to the people",
+    "how3Desc": "The circles with a person open a video: the people who work there tell you what they do and how they got there.",
+    "askTitle": "While you watch, ask yourself",
+    "ask1": "What does this company do, and in which sector?",
+    "ask2": "What jobs are there, and which path did the people doing them follow?",
+    "ask3": "Which skills are needed? Which values matter here?",
+    "ask4": "How might this job change in the coming years?",
+    "toursTitle": "The companies",
+    "progress": "{ready} of {total} available",
+    "comingSoon": "Coming soon",
+    "comingSoonDesc": "A new company will be added soon.",
+    "context": "The company videos are part of the Il FuturoMe.it platform, together with the inspiring stories of young professionals and the labour market data.",
+    "contextLink": "Go to the labour market"
   }
 }
