@@ -34,8 +34,9 @@ function hotspotRotation(h: TourHotspot): TourAngles {
   return { yaw: 0, pitch: 0, roll: 0 };
 }
 
+// Segno di passaggio a terra: anello sottile con un chevron che indica la direzione.
 const ARROW_SVG =
-  '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 42 30H31v12H17V30H6z"/></svg>';
+  '<svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring" cx="24" cy="24" r="21"/><path class="chevron" d="M15.5 28 24 19.5l8.5 8.5"/></svg>';
 
 // Stesse icone dell'editor (tratto su griglia 24×24).
 const ICON_PATHS: Record<string, string> = {

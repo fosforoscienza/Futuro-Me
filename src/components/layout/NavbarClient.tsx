@@ -6,6 +6,11 @@ import { useLocale } from "next-intl";
 import { useState } from "react";
 import { Menu, X, Globe } from "lucide-react";
 
+// I singoli tour 360 stanno sotto /tour360 ma appartengono a "Video in azienda".
+export function isActive(pathname: string, href: string) {
+  return pathname === href || (href === "/video-in-azienda" && pathname.startsWith("/tour360/"));
+}
+
 export function NavbarClient() {
   const t = useTranslations("nav");
   const pathname = usePathname();
@@ -16,6 +21,7 @@ export function NavbarClient() {
   const navLinks = [
     { href: "/progetto" as const, label: t("project") },
     { href: "/mercato-lavoro" as const, label: t("laborMarket") },
+    { href: "/video-in-azienda" as const, label: t("companyVideos") },
     { href: "/news" as const, label: t("news") },
   ];
 
@@ -37,7 +43,7 @@ export function NavbarClient() {
               key={link.href}
               href={link.href}
               className={`transition-colors ${
-                pathname === link.href
+                isActive(pathname, link.href)
                   ? "text-secondary font-bold"
                   : "text-secondary/70 hover:text-primary"
               }`}

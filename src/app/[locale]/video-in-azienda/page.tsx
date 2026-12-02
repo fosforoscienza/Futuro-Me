@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowRight, ArrowUpRight, Footprints, Move3d, PlayCircle } from "lucide-react";
+import { Footprints, Move3d, PlayCircle } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { listTours } from "@/lib/tour360";
 import { pageMetadata } from "@/lib/seo";
@@ -25,10 +25,9 @@ export async function generateMetadata({
   });
 }
 
-// Primo paragrafo della descrizione del tour, senza le emoji decorative iniziali.
+// Primo paragrafo della descrizione del tour.
 function lead(description?: string): string | undefined {
-  const first = description?.split(/\n\s*\n/)[0]?.trim();
-  return first?.replace(/^[\p{Extended_Pictographic}️\s]+/u, "") || undefined;
+  return description?.split(/\n\s*\n/)[0]?.trim() || undefined;
 }
 
 export default async function CompanyVideosPage({
@@ -136,17 +135,9 @@ export default async function CompanyVideosPage({
                     </div>
                   )}
                   <div className="p-6">
-                    <div className="flex items-start justify-between gap-4">
-                      <h3 className="text-2xl font-[var(--font-plus-jakarta)] font-bold text-secondary tracking-tight group-hover:text-primary transition-colors">
-                        {tour.title}
-                      </h3>
-                      <span
-                        aria-hidden="true"
-                        className="shrink-0 inline-flex size-10 items-center justify-center rounded-full border border-outline-variant text-secondary transition-colors group-hover:bg-primary group-hover:border-primary group-hover:text-on-primary"
-                      >
-                        <ArrowUpRight size={18} />
-                      </span>
-                    </div>
+                    <h3 className="text-2xl font-[var(--font-plus-jakarta)] font-bold text-secondary tracking-tight group-hover:text-primary transition-colors">
+                      {tour.title}
+                    </h3>
                     <p className="mt-2 text-sm font-bold text-on-surface-variant">
                       {tt("scenesCount", { count: tour.scenes.length })}
                       {videos > 0 && ` · ${tt("videosCount", { count: videos })}`}
@@ -154,6 +145,13 @@ export default async function CompanyVideosPage({
                     {text && (
                       <p className="mt-3 text-on-surface-variant leading-relaxed line-clamp-3">{text}</p>
                     )}
+                    <span className="mt-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-primary">
+                      {tt("open")}
+                      <span
+                        aria-hidden="true"
+                        className="h-px w-8 bg-primary/50 transition-all duration-500 group-hover:w-16 group-hover:bg-primary"
+                      />
+                    </span>
                   </div>
                 </Link>
               </li>
@@ -179,9 +177,9 @@ export default async function CompanyVideosPage({
           {t("context")}{" "}
           <Link
             href="/mercato-lavoro"
-            className="inline-flex items-center gap-1 text-primary font-bold hover:gap-2 transition-all"
+            className="text-primary font-bold underline decoration-primary/30 decoration-1 underline-offset-[6px] hover:decoration-primary transition-colors"
           >
-            {t("contextLink")} <ArrowRight size={16} aria-hidden="true" />
+            {t("contextLink")}
           </Link>
         </p>
       </section>

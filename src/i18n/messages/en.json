@@ -12,6 +12,8 @@
     "home": "Home",
     "project": "The Project",
     "laborMarket": "Labour Market",
+    "companyVideos": "Inside companies",
+    "companyVideosShort": "Companies",
     "news": "News",
     "archive": "Archive",
     "contacts": "Contacts",
@@ -367,7 +369,7 @@
     "metaTitle": "360° tour",
     "metaDescription": "Explore the workplaces of the Il Futuro Me project in 360°.",
     "eyebrow": "360° tour",
-    "intro": "Drag to look around and click the arrows on the floor to move. You can also pick a room from the list below.",
+    "intro": "Drag to look around and click the white circles on the floor to move. You can also pick a room from the list below.",
     "viewerLabel": "360° tour: {title}",
     "scenesLabel": "Rooms in this tour",
     "goTo": "Go to",
@@ -393,11 +395,12 @@
     },
     "playVideo": "Watch the video",
     "openLink": "Open the link",
-    "introVideo": "The circles with a person open a video: turn the sound up.",
+    "introVideo": "The yellow discs with a person open a video: turn the sound up.",
     "scenesCount": "{count, plural, one {# room} other {# rooms}}",
     "videosCount": "{count, plural, one {# video} other {# videos}}",
     "allTours": "Inside companies",
-    "open": "Step in"
+    "open": "Enter the tour",
+    "breadcrumb": "Breadcrumb"
   },
   "companyVideos": {
     "metaTitle": "Inside companies",
