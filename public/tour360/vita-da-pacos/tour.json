@@ -1,0 +1,383 @@
+{
+  "id": "tffcf6fe523",
+  "slug": "vita-da-pacos-57c1",
+  "title": "Vita da pacos",
+  "mode": "tour",
+  "startSceneId": "s9a10a68718",
+  "showCompass": false,
+  "version": "p-mwuu1ygs",
+  "updatedAt": "2026-11-24T15:11:49.948Z",
+  "vr": true,
+  "description": "🌱 Da oltre vent'anni lavoriamo nell'educazione, nella cooperazione sociale e nell'accoglienza della fragilità. Da qui è nato il desiderio di un progetto familiare immerso nella Natura, che rispecchiasse i nostri valori.\n\n🌿 Vita da Pacos è cresciuto grazie a un crowdfunding di amicizie, fiducia e condivisione, ed è diventato un sogno collettivo che unisce agricoltura, accoglienza, educazione e creatività.\n\n💚 Natura e buone relazioni rendono bella la vita: apriamo le porte a chi cerca un ritmo più lento e più umano, in un luogo dove tutte e tutti possono sentirsi a casa.",
+  "protected": false,
+  "scenes": [
+    {
+      "id": "s9a10a68718",
+      "title": "Accoglienza",
+      "image": {
+        "src": "media/mwutz8d0-263q3x693g4w670170-full.jpg",
+        "thumb": "media/mwutz8d0-263q3x693g4w670170-thumb.jpg",
+        "width": 3840,
+        "height": 1920
+      },
+      "correction": {
+        "pan": 0,
+        "tilt": 0,
+        "roll": 0
+      },
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0,
+        "zoom": 30
+      },
+      "hotspots": [
+        {
+          "id": "ha5070ab2c5",
+          "yaw": -162.07,
+          "pitch": -12.30984714873704,
+          "style": {
+            "kind": "arrow",
+            "direction": "avanti",
+            "label": "animali"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": -34,
+            "roll": 21
+          },
+          "action": {
+            "type": "goto",
+            "sceneId": "s084b9e9425",
+            "keepDirection": false
+          }
+        },
+        {
+          "id": "hb55cb90039",
+          "yaw": -3.31,
+          "pitch": -15.569606899971884,
+          "style": {
+            "kind": "icon",
+            "icon": "persona"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "video",
+            "video": "media/video-mwumpjn3-5n092z366p67010z3w.mp4",
+            "title": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "s084b9e9425",
+      "title": "Animali",
+      "image": {
+        "src": "media/mwutzosb-1a2n164e280g643j29-full.jpg",
+        "mobile": "media/mwutzosb-1a2n164e280g643j29-mobile.jpg",
+        "thumb": "media/mwutzosb-1a2n164e280g643j29-thumb.jpg",
+        "width": 8000,
+        "height": 4000
+      },
+      "correction": {
+        "pan": 0,
+        "tilt": 0,
+        "roll": 0
+      },
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0,
+        "zoom": 30
+      },
+      "hotspots": [
+        {
+          "id": "h2f90ab9d85",
+          "yaw": -78.27,
+          "pitch": -7.455228653859823,
+          "style": {
+            "kind": "arrow",
+            "direction": "avanti",
+            "label": "Orto"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "goto",
+            "sceneId": "sb5e4579221",
+            "keepDirection": false
+          }
+        },
+        {
+          "id": "h46b527cdce",
+          "yaw": 0.49,
+          "pitch": -16.40416689186927,
+          "style": {
+            "kind": "icon",
+            "icon": "persona"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "video",
+            "video": "media/video-mwumpxlb-6i1v1p576j2f665y1v.mp4",
+            "title": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "sb5e4579221",
+      "title": "Orto",
+      "image": {
+        "src": "media/mwuu06uv-3f6h1i01444i380p1u-full.jpg",
+        "thumb": "media/mwuu06uv-3f6h1i01444i380p1u-thumb.jpg",
+        "width": 3840,
+        "height": 1920
+      },
+      "correction": {
+        "pan": 0,
+        "tilt": 0,
+        "roll": 0
+      },
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0,
+        "zoom": 30
+      },
+      "hotspots": [
+        {
+          "id": "he1a091674d",
+          "yaw": 1.05,
+          "pitch": -1.344074159678916,
+          "style": {
+            "kind": "icon",
+            "icon": "persona"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "video",
+            "video": "media/video-mwumqawy-4f4a4l1m031q0z0c1r.mp4",
+            "title": ""
+          }
+        },
+        {
+          "id": "h909157fae7",
+          "yaw": 155.5,
+          "pitch": -13.612321476943002,
+          "style": {
+            "kind": "arrow",
+            "direction": "avanti",
+            "label": "salone"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": -31,
+            "roll": 18
+          },
+          "action": {
+            "type": "goto",
+            "sceneId": "s538afa58a2",
+            "keepDirection": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "s538afa58a2",
+      "title": "Salone",
+      "image": {
+        "src": "media/mwuu0ipd-0l090v5i086n31715t-full.jpg",
+        "thumb": "media/mwuu0ipd-0l090v5i086n31715t-thumb.jpg",
+        "width": 3840,
+        "height": 1920
+      },
+      "correction": {
+        "pan": 0,
+        "tilt": 0,
+        "roll": 0
+      },
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0,
+        "zoom": 30
+      },
+      "hotspots": [
+        {
+          "id": "hbde3731b39",
+          "yaw": 31.01,
+          "pitch": -24.425885090449285,
+          "style": {
+            "kind": "icon",
+            "icon": "persona"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "video",
+            "video": "media/video-mwumqsgk-3d4j6u123a053d6y51.mp4",
+            "title": ""
+          }
+        },
+        {
+          "id": "hab9dc4ed95",
+          "yaw": -34.95,
+          "pitch": -15.010389147253226,
+          "style": {
+            "kind": "arrow",
+            "direction": "avanti",
+            "label": "Bar Ristorante"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": -21,
+            "roll": 18
+          },
+          "action": {
+            "type": "goto",
+            "sceneId": "sbb6a809936",
+            "keepDirection": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "sbb6a809936",
+      "title": "Bar ristorante",
+      "image": {
+        "src": "media/mwuu158h-6q2o0s6v0i3v150v0p-full.jpg",
+        "thumb": "media/mwuu158h-6q2o0s6v0i3v150v0p-thumb.jpg",
+        "width": 3840,
+        "height": 1920
+      },
+      "correction": {
+        "pan": 0,
+        "tilt": 0,
+        "roll": 0
+      },
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0,
+        "zoom": 30
+      },
+      "hotspots": [
+        {
+          "id": "hf8c1569c98",
+          "yaw": 1.48,
+          "pitch": -7.634336717089899,
+          "style": {
+            "kind": "icon",
+            "icon": "persona"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "video",
+            "video": "media/video-mwumr5bt-443y0x1e0n5m1v654f.mp4",
+            "title": ""
+          }
+        },
+        {
+          "id": "h8e5a26aec9",
+          "yaw": 171,
+          "pitch": -16.520473483262208,
+          "style": {
+            "kind": "arrow",
+            "direction": "avanti",
+            "size": 76,
+            "label": "Esterno"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "goto",
+            "sceneId": "sd861f95ae4",
+            "keepDirection": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "sd861f95ae4",
+      "title": "Esterno",
+      "image": {
+        "src": "media/mwuu1j5r-316o6p5l1y4f0o535c-full.jpg",
+        "mobile": "media/mwuu1j5r-316o6p5l1y4f0o535c-mobile.jpg",
+        "thumb": "media/mwuu1j5r-316o6p5l1y4f0o535c-thumb.jpg",
+        "width": 8000,
+        "height": 4000
+      },
+      "correction": {
+        "pan": 0,
+        "tilt": 0,
+        "roll": 0
+      },
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0,
+        "zoom": 30
+      },
+      "hotspots": [
+        {
+          "id": "hc302cd22e5",
+          "yaw": -5.9,
+          "pitch": -4.472805042302242,
+          "style": {
+            "kind": "icon",
+            "icon": "persona"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "video",
+            "video": "media/video-mwumrli5-5o2337054i2x703p2j.mp4",
+            "title": ""
+          }
+        },
+        {
+          "id": "h10ed23a745",
+          "yaw": 26.35,
+          "pitch": -9.728261525867847,
+          "style": {
+            "kind": "button",
+            "text": "Sito Web"
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          },
+          "action": {
+            "type": "url",
+            "href": "https://vitadapacos.com",
+            "newTab": true
+          }
+        }
+      ]
+    }
+  ]
+}
